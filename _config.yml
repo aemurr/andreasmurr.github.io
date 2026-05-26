@@ -129,7 +129,7 @@ author:
     #   icon: "fab fa-fw fa-instagram"
     #   # url: "https://instagram.com/"
     - label: "Google Scholar"
-      # icon: "fab fa-fw fa-google-scholar"
+      icon: "fa-brands fa-google-scholar"  
       url: https://scholar.google.com/citations?user=YNLsHWMAAAAJ&hl=en&oi=ao
     - label: "ORCID"
       icon: "fab fa-orcid"
