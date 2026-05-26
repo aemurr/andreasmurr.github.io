@@ -85,8 +85,6 @@
   year: 2022
   type: journal
   doi: "https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/citizen-forecasting-the-2022-french-presidential-elections/0FBB7FDC3FAF7F41A2E99C595D7753AF"
-  abstract: >
-    An abstract in not available.
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/162995/1/WRAP-citizen-forecasting-2022-French-presidential-election-Murr-2022.pdf" }
 
@@ -96,8 +94,6 @@
   year: 2022
   type: journal
   doi: "https://doi.org/10.1017/S1049096521000925"
-  abstract: >
-    An abstract in not available.
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/154353/1/WRAP-Citizen-forecasts-2021-German-election-2021.pdf" }
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/WVTI2K" }
@@ -131,7 +127,6 @@
   year: 2021
   type: journal
   doi: "https://doi.org/10.1017/S1049096520001456"
-  abstract:
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/141356/1/WRAP-citizen-forecasting%202020-state-by-state-experiment-Murr-2020.pdf" }
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S1594S" }
@@ -205,8 +200,6 @@
   year: 2024
   type: book_chapter
   doi: "https://doi.org/10.1007/978-3-658-42694-1_15"
-  abstract: >
-    [Add abstract here.]
   links: []
 
 - title: "\"Wisdom of Crowds\""
@@ -214,6 +207,4 @@
   year: 2017
   type: book_chapter
   doi: "https://www.researchgate.net/publication/308985928_Wisdom_of_Crowds"
-  abstract: >
-    [Add abstract here.]
   links: []
