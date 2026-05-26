@@ -1,0 +1,39 @@
+{%- comment -%}
+  Renders a single blog post entry. Tight three-line layout:
+    line 1: title (linked to the post URL)
+    line 2: co-authors (if any)
+    line 3: venue, year
+  Expects: include.post — one entry from site.data.blogposts
+{%- endcomment -%}
+
+<div class="pub-entry">
+  <p class="pub-title">
+    {%- if include.post.url -%}
+      <a href="{{ include.post.url }}">{{ include.post.title }}</a>
+    {%- else -%}
+      {{ include.post.title }}
+    {%- endif -%}
+  </p>
+
+  {%- if include.post.coauthors and include.post.coauthors.size > 0 %}
+  <p class="pub-authors">
+    with
+    {% for key in include.post.coauthors -%}
+      {%- assign person = site.data.coauthors[key] -%}
+      {%- if person.url -%}
+        <a href="{{ person.url }}">{{ person.name }}</a>
+      {%- elsif person.name -%}
+        {{ person.name }}
+      {%- else -%}
+        {{ key }}
+      {%- endif -%}
+      {%- if forloop.last == false and forloop.rindex == 2 %} &amp; {% elsif forloop.last == false %}, {% endif -%}
+    {%- endfor %}
+  </p>
+  {%- endif %}
+
+  <p class="pub-venue-line">
+    <span class="pub-venue">{{ include.post.venue }}</span>,
+    <span class="pub-year">{{ include.post.year }}</span>
+  </p>
+</div>

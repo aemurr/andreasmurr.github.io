@@ -71,3 +71,11 @@ justin_savoie:
 ericka_rascon:
   name: "Ericka Rascón"
   url: "https://erickarascon.com/"
+
+steve_fisher:
+  name: "Steve Fisher"
+  url: "https://www.trinity.ox.ac.uk/people/stephen-fisher"
+
+paul_whiteley:
+  name: "Paul Whiteley"
+  # url: "https://www.essex.ac.uk/people/whitt27905/paul-whiteley"  # TODO verify

@@ -1,0 +1,110 @@
+# Blog posts data file.
+#
+# Each entry is one blog post. Order in this file = render order on
+# the page (newest at top, by convention).
+#
+# Fields:
+#   title:     Post title (string). Used as the linked heading.
+#   coauthors: List of keys from _data/coauthors.yml. Omit or leave
+#              empty for sole-authored posts.
+#   venue:     Where it was published (string). Rendered in italics.
+#   year:      Year (integer). Used to group posts by year heading.
+#   url:       Link to the post.
+
+- title: "The Party Leadership Model predicts a Labour overall majority"
+  venue: "Elections Etc"
+  year: 2024
+  url: "https://electionsetc.com/2024/07/01/the-party-leadership-model-predicts-a-labour-overall-majority/"
+
+- title: "Forecasts suggest Claudia Sheinbaum is likely to win the 2024 Mexican presidential election – though there are mixed signals"
+  coauthors: [michael_lewis_beck]
+  venue: "LSE United States Politics and Policy"
+  year: 2024
+  url: "https://blogs.lse.ac.uk/usappblog/2024/05/22/forecasts-suggest-claudia-sheinbaum-is-likely-to-win-the-2024-mexican-presidential-election-though-there-are-mixed-signals/"
+
+- title: "Can Mexicans predict the presidential election in June?"
+  coauthors: [michael_lewis_beck]
+  venue: "Oxford University Politics Blog"
+  year: 2024
+  url: "https://blog.politics.ox.ac.uk/can-mexicans-predict-the-presidential-election-in-june/"
+
+- title: "Truss is good news for Labour's electoral prospects"
+  coauthors: [steve_fisher]
+  venue: "LSE British Politics and Policy"
+  year: 2022
+  url: "https://blogs.lse.ac.uk/politicsandpolicy/truss-is-good-news-for-labours-electoral-prospects/"
+
+- title: "Citizen forecasting suggests Macron will win a comfortable victory over Marine Le Pen"
+  coauthors: [yannick_dufresne, justin_savoie, bruno_jerome, michael_lewis_beck]
+  venue: "LSE European Politics and Policy"
+  year: 2022
+  url: "https://blogs.lse.ac.uk/europpblog/2022/04/22/citizen-forecasting-suggests-macron-will-win-a-comfortable-victory-over-marine-le-pen/"
+
+- title: "What do citizens forecast for the 2021 German federal election?"
+  venue: "Elections Etc"
+  year: 2021
+  url: "https://electionsetc.com/2021/09/24/what-do-citizens-forecast-for-the-2021-german-federal-election/"
+
+- title: "Citizens' Forecast for the 2021 German National Election"
+  coauthors: [mark_kayser, arndt_leininger, lukas_stoetzer]
+  venue: "aleininger.eu"
+  year: 2021
+  url: "https://aleininger.eu/citizens_forecast2021/"
+
+- title: "Crunching decades of leadership election results suggests Labour should pick Keir Starmer"
+  coauthors: [steve_fisher]
+  venue: "Prospect Magazine"
+  year: 2020
+  url: "https://www.prospectmagazine.co.uk/politics/crunching-decades-of-leadership-election-results-suggests-labour-should-pick-keir-starmer"
+
+- title: "The Party Leadership Model predicts a Conservative overall majority"
+  coauthors: [steve_fisher]
+  venue: "Elections Etc"
+  year: 2019
+  url: "https://electionsetc.com/2019/12/10/the-party-leadership-model-predicts-a-conservative-overall-majority/"
+
+- title: "Citizen forecasting 2019: a big win for the Conservatives"
+  coauthors: [mary_stegmaier, michael_lewis_beck]
+  venue: "LSE British Politics and Policy Blog"
+  year: 2019
+  url: "https://blogs.lse.ac.uk/politicsandpolicy/citizen-forecasting-2019-a-big-win-for-the-conservatives/"
+
+- title: "Why vote expectations are a better tool for predicting election results than vote intentions"
+  coauthors: [mary_stegmaier, michael_lewis_beck]
+  venue: "LSE British Politics and Policy"
+  year: 2019
+  url: "https://blogs.lse.ac.uk/politicsandpolicy/vote-expections-vs-intentions/"
+
+- title: "How did the U.K. election forecasts do?"
+  coauthors: [mary_stegmaier, michael_lewis_beck]
+  venue: "Monkey Cage – The Washington Post"
+  year: 2017
+  url: "https://www.washingtonpost.com/news/monkey-cage/wp/2017/06/12/how-did-the-u-k-election-forecasts-do/"
+
+- title: "New British election forecast: Conservatives gain 31 seats and have 77% chance of controlling a majority"
+  coauthors: [mary_stegmaier, michael_lewis_beck]
+  venue: "Monkey Cage – The Washington Post"
+  year: 2017
+  url: "https://www.washingtonpost.com/news/monkey-cage/wp/2017/06/06/can-people-rather-than-pollsters-accurately-predict-thursdays-u-k-election/"
+
+- title: "Using citizen forecasts we predict that with 362 electoral votes, Hillary Clinton will be the next president"
+  coauthors: [mary_stegmaier, michael_lewis_beck]
+  venue: "LSE American Politics and Policy"
+  year: 2016
+  url: "https://blogs.lse.ac.uk/usappblog/2016/11/03/using-citizen-forecasts-we-predict-that-with-362-electoral-votes-hillary-clinton-will-be-the-next-president/"
+
+- title: "The State and Future of Political Methodology"
+  coauthors: [steve_fisher, paul_whiteley]
+  venue: "PSA Blog"
+  year: 2015
+  url: "https://www.psa.ac.uk/psa/news/state-and-future-political-methodology"
+
+- title: "Members of Parliament Accurately Predict Who Becomes Prime Minister"
+  venue: "The Plot"
+  year: 2015
+  url: "http://www.the-plot.org/2015/07/03/members-of-parliament-accurately-predict-who-becomes-prime-minister/"
+
+- title: "Citizens Forecast a Hung Parliament with the Conservatives as the Largest Party"
+  venue: "LSE British Politics and Policy"
+  year: 2015
+  url: "http://blogs.lse.ac.uk/politicsandpolicy/citizens-forecast-a-hung-parliament-with-the-conservatives-as-the-largest-party/"
