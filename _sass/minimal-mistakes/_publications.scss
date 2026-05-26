@@ -1,10 +1,9 @@
 /* ===================================================================
-   Publications page styling
+   Publications page styling — tight layout
    ===================================================================
    Designed for Minimal Mistakes. Uses the theme's color variables
    ($text-color, $muted-text-color, $border-color, $background-color,
-   $link-color) so it adapts automatically to whichever Minimal
-   Mistakes skin you're using.
+   $link-color) so it adapts to your active skin.
    =================================================================== */
 
 .pub-list {
@@ -27,18 +26,23 @@
 }
 
 .pub-entry {
-  padding: 1.25em 0;
+  padding: 1em 0;
   border-bottom: 1px solid mix($border-color, $background-color, 50%);
 
   &:last-child {
     border-bottom: none;
+  }
+
+  /* Reset any inherited paragraph margins from the theme so our
+     three lines (title, authors, venue) sit flush against each other. */
+  > p {
+    margin: 0;
   }
 }
 
 .pub-title {
   font-size: 1em;
   font-weight: 600;
-  margin: 0 0 0.3em;
   line-height: 1.4;
 
   a {
@@ -53,11 +57,11 @@
   }
 }
 
-.pub-meta {
+.pub-authors {
   font-size: 0.9em;
   color: $muted-text-color;
-  margin: 0 0 0.5em;
-  line-height: 1.55;
+  line-height: 1.5;
+  margin-top: 0.15em !important;
 
   a {
     color: $text-color;
@@ -70,6 +74,12 @@
       border-bottom-color: $link-color;
     }
   }
+}
+
+.pub-venue-line {
+  font-size: 0.9em;
+  line-height: 1.5;
+  margin-top: 0.15em !important;
 
   .pub-venue {
     font-style: italic;
@@ -81,14 +91,20 @@
   }
 }
 
-.pub-links {
+/* All action pills (preprint, replication, abstract toggle...)
+   share one flex row. .pub-abstract is allowed to grow to 100% so
+   its body breaks below the row when opened. */
+.pub-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4em;
-  margin: 0.5em 0 0;
+  align-items: center;
+  margin-top: 0.6em;
 }
 
-.pub-link {
+/* Shared pill styling for both link pills and the abstract toggle. */
+.pub-link,
+.pub-abstract > summary {
   display: inline-flex;
   align-items: center;
   gap: 0.4em;
@@ -100,6 +116,7 @@
   text-decoration: none;
   border: 1px solid transparent;
   transition: all 0.15s ease;
+  cursor: pointer;
 
   i {
     font-size: 0.9em;
@@ -113,21 +130,10 @@
 }
 
 .pub-abstract {
-  margin-top: 0.6em;
+  margin: 0;
 
-  summary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4em;
-    font-size: 0.78em;
-    color: $muted-text-color;
-    background: mix($border-color, $background-color, 40%);
-    padding: 0.3em 0.7em;
-    border-radius: $border-radius;
-    border: 1px solid transparent;
-    cursor: pointer;
+  > summary {
     list-style: none;
-    transition: all 0.15s ease;
 
     &::-webkit-details-marker {
       display: none;
@@ -138,22 +144,22 @@
     }
 
     i {
-      font-size: 0.9em;
       transition: transform 0.15s ease;
-    }
-
-    &:hover {
-      color: $text-color;
-      border-color: $border-color;
     }
   }
 
-  &[open] summary i {
+  &[open] > summary i {
     transform: rotate(90deg);
   }
 
+  /* When abstract opens, the body needs to break to a new line
+     below all the action pills. flex-basis: 100% does this. */
+  &[open] {
+    flex-basis: 100%;
+  }
+
   .abstract-body {
-    margin: 0.8em 0 0;
+    margin: 0.6em 0 0;
     padding: 0.8em 1em;
     font-size: 0.9em;
     line-height: 1.65;
