@@ -265,9 +265,9 @@
     issn = {0169-2070},
     doi = {https://doi.org/10.1016/j.ijforecast.2017.11.006},
     url = {https://www.sciencedirect.com/science/article/pii/S0169207017301371},
-    author = {Debra Leiter and Andreas Murr and Ericka {Rascón Ramírez} and Mary Stegmaier},
+    author = {Murr, Andreas and Leiter, Debra and Rascón Ramírez, Ericka and Stegmaier, Mary},
     keywords = {Social networks, Election forecasting, Citizen forecasting, Public opinion, Political interest, Expectations, Germany},
-    abstract = {Most citizens correctly forecast which party will win a given election, and such forecasts usually have a higher level of accuracy than voter intention polls. How do citizens do it? We argue that social networks are a big part of the answer: much of what we know as citizens comes from our interactions with others. Previous research has considered only indirect characteristics of social networks when analyzing why citizens are good forecasters. We use a unique German survey and consider direct measures of social networks in order to explore their role in election forecasting. We find that three network characteristics –  size, political composition, and frequency of political discussion – are among the most important variables when predicting the accuracy of citizens’ election forecasts.}
+    abstract = {Most citizens correctly forecast which party will win a given election, and such forecasts usually have a higher level of accuracy than voter intention polls. How do citizens do it? We argue that social networks are a big part of the answer: much of what we know as citizens comes from our interactions with others. Previous research has considered only indirect characteristics of social networks when analyzing why citizens are good forecasters. We use a unique German survey and consider direct measures of social networks in order to explore their role in election forecasting. We find that three network characteristics -  size, political composition, and frequency of political discussion – are among the most important variables when predicting the accuracy of citizens’ election forecasts.}
     }
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/95184/7/WRAP-social-networks-citizen-election-forecasting-Murr-2017.pdf" }
