@@ -213,13 +213,6 @@
       display: none;
     }
 
-    i {
-      transition: transform 0.15s ease;
-    }
-  }
-
-  &[open] > summary i {
-    transform: rotate(90deg);
   }
 
   /* When BibTeX opens, the code block needs to break to its own line
