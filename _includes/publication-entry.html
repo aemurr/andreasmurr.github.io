@@ -3,7 +3,8 @@
     line 1: title (linked)
     line 2: co-authors (if any)
     line 3: venue, year
-    line 4: action pills (preprint, replication, etc.) AND abstract toggle
+    line 4: action pills (preprint, replication, etc.), abstract toggle,
+             AND bibtex toggle
   Expects: include.pub — one entry from site.data.publications
 {%- endcomment -%}
 
@@ -41,10 +42,13 @@
   {%- assign abstract_text = include.pub.abstract | strip -%}
   {%- assign has_abstract = false -%}
   {%- if abstract_text != "" and abstract_text != "[Add abstract here.]" -%}{%- assign has_abstract = true -%}{%- endif -%}
+  {%- assign bibtex_text = include.pub.bibtex | strip -%}
+  {%- assign has_bibtex = false -%}
+  {%- if bibtex_text != "" -%}{%- assign has_bibtex = true -%}{%- endif -%}
   {%- assign has_links = false -%}
   {%- if include.pub.links and include.pub.links.size > 0 -%}{%- assign has_links = true -%}{%- endif -%}
 
-  {%- if has_links or has_abstract %}
+  {%- if has_links or has_abstract or has_bibtex %}
   <div class="pub-actions">
     {%- if has_links %}
     {% for link in include.pub.links -%}
@@ -55,6 +59,12 @@
     <details class="pub-abstract">
       <summary><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Abstract</summary>
       <p class="abstract-body">{{ include.pub.abstract | strip }}</p>
+    </details>
+    {%- endif %}
+    {%- if has_bibtex %}
+    <details class="pub-bibtex">
+      <summary><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>BibTeX</summary>
+      <pre class="bibtex-body"><code>{{ include.pub.bibtex | strip | escape }}</code></pre>
     </details>
     {%- endif %}
   </div>

@@ -104,7 +104,8 @@
 
 /* Shared pill styling for both link pills and the abstract toggle. */
 .pub-link,
-.pub-abstract > summary {
+.pub-abstract > summary,
+.pub-bibtex > summary {
   display: inline-flex;
   align-items: center;
   gap: 0.4em;
@@ -167,5 +168,111 @@
     background: mix($border-color, $background-color, 25%);
     border-left: 3px solid $border-color;
     border-radius: 0;
+  }
+}
+
+/* ===================================================================
+   ADDITIONS for the BibTeX toggle.
+   Paste this into your existing _sass/_publications.scss, at the
+   bottom (anywhere outside another block).
+   =================================================================== */
+
+/* The BibTeX summary pill reuses the same shared pill styling as
+   .pub-link and .pub-abstract > summary. We just need to add it
+   to that shared selector. Find the existing rule:
+
+     .pub-link,
+     .pub-abstract > summary {
+       ...
+     }
+
+   And change it to:
+
+     .pub-link,
+     .pub-abstract > summary,
+     .pub-bibtex > summary {
+       ...
+     }
+
+   That gives the BibTeX pill identical styling to the Abstract pill.
+*/
+
+/* These rules below are the genuinely new ones: */
+
+.pub-bibtex {
+  margin: 0;
+
+  > summary {
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::marker {
+      display: none;
+    }
+
+    i {
+      transition: transform 0.15s ease;
+    }
+  }
+
+  &[open] > summary i {
+    transform: rotate(90deg);
+  }
+
+  /* When BibTeX opens, the code block needs to break to its own line
+     below all the action pills, just like the abstract body does. */
+  &[open] {
+    flex-basis: 100%;
+  }
+
+  .bibtex-body {
+    margin: 0.6em 0 0;
+    padding: 0.8em 1em;
+    font-size: 0.8em;
+    line-height: 1.5;
+    color: $text-color;
+    background: mix($border-color, $background-color, 25%);
+    border-left: 3px solid $border-color;
+    border-radius: 0;
+    overflow-x: auto;        /* horizontal scroll if a line is too long */
+    white-space: pre;         /* preserve BibTeX formatting exactly */
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+    code {
+      background: none;
+      padding: 0;
+      font-size: inherit;
+      color: inherit;
+    }
+  }
+}
+
+/* ===================================================================
+   Style for the "Download all citations as BibTeX" link at the top
+   of the publications page. Paste into _sass/_publications.scss.
+   =================================================================== */
+
+.pub-bibtex-download {
+  font-size: 0.85em;
+  margin: 0 0 1.5em;
+  color: $muted-text-color;
+
+  i {
+    margin-right: 0.4em;
+  }
+
+  a {
+    color: $muted-text-color;
+    text-decoration: none;
+    border-bottom: 1px dotted $muted-text-color;
+
+    &:hover {
+      color: $link-color;
+      border-bottom-style: solid;
+      border-bottom-color: $link-color;
+    }
   }
 }
