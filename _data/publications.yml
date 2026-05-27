@@ -123,7 +123,16 @@
   abstract: >
     When analyzing data, researchers are often less interested in the parameters of statistical models than in functions of these parameters such as predicted values. Here we show that Bayesian simulation with Markov-Chain Monte Carlo tools makes it easy to compute these quantities of interest with their uncertainty. We illustrate how to produce customary and relatively new quantities of interest such as variable importance ranking, posterior predictive data, difficult marginal effects, and model comparison statistics to allow researchers to report more informative results.
   bibtex: |
-    @article{murr2023computing, title={Computing quantities of interest and their uncertainty using Bayesian simulation}, volume={11}, DOI={10.1017/psrm.2022.18}, number={3}, journal={Political Science Research and Methods}, author={Murr, Andreas and Traunmüller, Richard and Gill, Jeff}, year={2023}, pages={623–632}}
+    @article{murr2023computing,
+    title={Computing quantities of interest and their uncertainty using Bayesian simulation},
+    volume={11},
+    DOI={10.1017/psrm.2022.18},
+    number={3},
+    journal={Political Science Research and Methods},
+    author={Murr, Andreas and Traunmüller, Richard and Gill, Jeff},
+    year={2023},
+    pages={623–632}
+    }
   links:
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ONY6WJ" }
 
@@ -134,7 +143,16 @@
   type: journal
   doi: "https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/citizen-forecasting-the-2022-french-presidential-elections/0FBB7FDC3FAF7F41A2E99C595D7753AF"
   bibtex: |
-    @article{dufrense2022citizen, title={Citizen Forecasting: The 2022 French Presidential Election}, volume={55}, DOI={10.1017/S1049096522000567}, number={4}, journal={PS: Political Science &#38; Politics}, author={Dufresne, Yannick and Jérôme, Bruno and Lewis-Beck, Michael S. and Murr, Andreas E. and Savoie, Justin}, year={2022}, pages={730–734}}
+    @article{dufrense2022citizen,
+    title={Citizen Forecasting: The 2022 French Presidential Election},
+    volume={55},
+    DOI={10.1017/S1049096522000567},
+    number={4},
+    journal={PS: Political Science &#38; Politics},
+    author={Dufresne, Yannick and Jérôme, Bruno and Lewis-Beck, Michael S. and Murr, Andreas E. and Savoie, Justin},
+    year={2022},
+    pages={730–734}
+    }
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/162995/1/WRAP-citizen-forecasting-2022-French-presidential-election-Murr-2022.pdf" }
 
@@ -145,7 +163,16 @@
   type: journal
   doi: "https://doi.org/10.1017/S1049096521000925"
   bibtex: |
-    @article{murr2022citizen, title={Citizen Forecasts of the 2021 German Election}, volume={55}, DOI={10.1017/S1049096521000925}, number={1}, journal={PS: Political Science &#38; Politics}, author={Murr, Andreas E. and Lewis-Beck, Michael S.}, year={2022}, pages={97–101}}
+    @article{murr2022citizen,
+    title={Citizen Forecasts of the 2021 German Election},
+    volume={55},
+    DOI={10.1017/S1049096521000925},
+    number={1},
+    journal={PS: Political Science &#38; Politics},
+    author={Murr, Andreas E. and Lewis-Beck, Michael S.},
+    year={2022},
+    pages={97–101}
+    }
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/154353/1/WRAP-Citizen-forecasts-2021-German-election-2021.pdf" }
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/WVTI2K" }
@@ -184,7 +211,16 @@
   abstract: >
     Are ordinary citizens better at predicting election results than conventional voter intention polls? The authors address this question by comparing eight forecasting models for British general elections: one based on voters' expectations of who will win and seven based on who voters themselves intend to vote for (including ‘uniform national swing model’ and ‘cube rule’ models). The data come from ComRes and Gallup polls as well as the Essex Continuous Monitoring Surveys, 1950–2017, yielding 449 months with both expectation and intention polls. The large sample size permits comparisons of the models' prediction accuracy not just in the months prior to the election, but in the years leading up to it. Vote expectation models outperform vote intention models in predicting both the winning party and parties' seat shares.
   bibtex: |
-    @article{murr2021vote, title={Vote Expectations Versus Vote Intentions: Rival Forecasting Strategies}, volume={51}, DOI={10.1017/S0007123419000061}, number={1}, journal={British Journal of Political Science}, author={Murr, Andreas E. and Stegmaier, Mary and Lewis-Beck, Michael S.}, year={2021}, pages={60–67}}
+    @article{murr2021vote,
+    title={Vote Expectations Versus Vote Intentions: Rival Forecasting Strategies},
+    volume={51},
+    DOI={10.1017/S0007123419000061},
+    number={1},
+    journal={British Journal of Political Science},
+    author={Murr, Andreas E. and Stegmaier, Mary and Lewis-Beck, Michael S.},
+    year={2021},
+    pages={60–67}
+    }
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/113476/1/WRAP-vote-expectations-versus-intentions-strategies-Murr-2019.pdf" }
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/9JLCSY" }
@@ -195,6 +231,17 @@
   year: 2021
   type: journal
   doi: "https://doi.org/10.1017/S1049096520001456"
+  bibtex: |
+    @article{murr2021citizen,
+     title={Citizen Forecasting 2020: A State-by-State Experiment},
+     volume={54},
+     DOI={10.1017/S1049096520001456},
+     number={1},
+     journal={PS: Political Science &#38; Politics},
+     author={Murr, Andreas E. and Lewis-Beck, Michael S.},
+     year={2021},
+     pages={91–95}
+     }
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/141356/1/WRAP-citizen-forecasting%202020-state-by-state-experiment-Murr-2020.pdf" }
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/S1594S" }
@@ -207,6 +254,21 @@
   doi: "https://www.sciencedirect.com/science/article/pii/S0169207017301371"
   abstract: >
     Most citizens correctly forecast which party will win a given election, and such forecasts usually have a higher level of accuracy than voter intention polls. How do citizens do it? We argue that social networks are a big part of the answer: much of what we know as citizens comes from our interactions with others. Previous research has considered only indirect characteristics of social networks when analyzing why citizens are good forecasters. We use a unique German survey and consider direct measures of social networks in order to explore their role in election forecasting. We find that three network characteristics –  size, political composition, and frequency of political discussion – are among the most important variables when predicting the accuracy of citizens’ election forecasts.
+  bibtex:
+    @article{leiter2018social,
+    title = {Social networks and citizen election forecasting: The more friends the better},
+    journal = {International Journal of Forecasting},
+    volume = {34},
+    number = {2},
+    pages = {235-248},
+    year = {2018},
+    issn = {0169-2070},
+    doi = {https://doi.org/10.1016/j.ijforecast.2017.11.006},
+    url = {https://www.sciencedirect.com/science/article/pii/S0169207017301371},
+    author = {Debra Leiter and Andreas Murr and Ericka {Rascón Ramírez} and Mary Stegmaier},
+    keywords = {Social networks, Election forecasting, Citizen forecasting, Public opinion, Political interest, Expectations, Germany},
+    abstract = {Most citizens correctly forecast which party will win a given election, and such forecasts usually have a higher level of accuracy than voter intention polls. How do citizens do it? We argue that social networks are a big part of the answer: much of what we know as citizens comes from our interactions with others. Previous research has considered only indirect characteristics of social networks when analyzing why citizens are good forecasters. We use a unique German survey and consider direct measures of social networks in order to explore their role in election forecasting. We find that three network characteristics –  size, political composition, and frequency of political discussion – are among the most important variables when predicting the accuracy of citizens’ election forecasts.}
+    }
   links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://wrap.warwick.ac.uk/id/eprint/95184/7/WRAP-social-networks-citizen-election-forecasting-Murr-2017.pdf" }
 
@@ -217,6 +279,20 @@
   doi: "http://dx.doi.org/10.1016/j.electstud.2015.11.018"
   abstract: >
     Who do you think will win in your constituency? Most citizens correctly answer this question, and groups are even better at answering it. Combining individual forecasts results in the ‘wisdom of crowds’ explained by Condorcet's jury theorem. This paper demonstrates the accuracy of citizen forecasts in seven British General Elections between 1964 and 2010, and reports what citizens interviewed in February and March forecasted for the election in May 2015. ‘Citizen forecasting’ predicts vote shares and winners in constituency elections, and seat numbers and governments in national elections. The paper also introduces a new method for predicting vote shares from citizen forecasts. Citizen forecasts are direct, accurate, and comprehensible. Pollsters should collect them and communicate their results more often.
+  bibtex: |
+    @article{murr2016wisdom,
+    title = {The wisdom of crowds: What do citizens forecast for the 2015 British General Election?},
+    journal = {Electoral Studies},
+    volume = {41},
+    pages = {283-288},
+    year = {2016},
+    issn = {0261-3794},
+    doi = {https://doi.org/10.1016/j.electstud.2015.11.018},
+    url = {https://www.sciencedirect.com/science/article/pii/S0261379415002255},
+    author = {Andreas E. Murr},
+    keywords = {Citizen forecasting, Combining forecasts, Condorcet's jury theorem, Election forecasting, Election surveys},
+    abstract = {Who do you think will win in your constituency? Most citizens correctly answer this question, and groups are even better at answering it. Combining individual forecasts results in the ‘wisdom of crowds’ explained by Condorcet's jury theorem. This paper demonstrates the accuracy of citizen forecasts in seven British General Elections between 1964 and 2010, and reports what citizens interviewed in February and March forecasted for the election in May 2015. ‘Citizen forecasting’ predicts vote shares and winners in constituency elections, and seat numbers and governments in national elections. The paper also introduces a new method for predicting vote shares from citizen forecasts. Citizen forecasts are direct, accurate, and comprehensible. Pollsters should collect them and communicate their results more often.}
+    }
   links: []
 
 - title: "The Wisdom of Crowds: Applying Condorcet's Jury Theorem to Forecasting U.S. Presidential Elections"
@@ -226,6 +302,21 @@
   doi: "https://doi.org/10.1016/j.ijforecast.2014.12.002"
   abstract: >
     Increasingly, professional forecasters rely on citizen forecasts when predicting election results. Following this approach, forecasters predict the winning party to be the one which most citizens have said will win. This approach predicts winners and vote shares well, but related research has shown that some citizens forecast better than others. Extensions of Condorcet’s jury theorem suggest that naïve citizen forecasting can be improved by delegating the forecasting to the most competent citizens and by weighting their forecasts by their level of competence. Indeed, doing so increases both the accuracy of vote share predictions and the number of states forecast correctly. Allocating the state’s electoral votes to the candidate who the most weighted delegates say will win yields a simple but successful forecasting model of the US Presidency. The ‘wisdom of crowds’ model predicts eight presidential elections out of nine correctly. The results suggest that delegating and weighting provide easy ways to improve citizen forecasting.
+  bibtex: |
+    @article{murr2015wisdom,
+    title = {The wisdom of crowds: Applying Condorcet’s jury theorem to forecasting US presidential elections},
+    journal = {International Journal of Forecasting},
+    volume = {31},
+    number = {3},
+    pages = {916-929},
+    year = {2015},
+    issn = {0169-2070},
+    doi = {https://doi.org/10.1016/j.ijforecast.2014.12.002},
+    url = {https://www.sciencedirect.com/science/article/pii/S0169207014001770},
+    author = {Andreas E. Murr},
+    keywords = {Citizen forecasting, Combining forecasts, Condorcet’s jury theorem, Election forecasting, Election surveys, Weighting},
+    abstract = {Increasingly, professional forecasters rely on citizen forecasts when predicting election results. Following this approach, forecasters predict the winning party to be the one which most citizens have said will win. This approach predicts winners and vote shares well, but related research has shown that some citizens forecast better than others. Extensions of Condorcet’s jury theorem suggest that naïve citizen forecasting can be improved by delegating the forecasting to the most competent citizens and by weighting their forecasts by their level of competence. Indeed, doing so increases both the accuracy of vote share predictions and the number of states forecast correctly. Allocating the state’s electoral votes to the candidate who the most weighted delegates say will win yields a simple but successful forecasting model of the US Presidency. The ‘wisdom of crowds’ model predicts eight presidential elections out of nine correctly. The results suggest that delegating and weighting provide easy ways to improve citizen forecasting.}
+    }
   links: []
 
 - title: "The Party Leadership Model: An Early Forecast of the 2015 British General Election"
@@ -235,6 +326,17 @@
   doi: "https://doi.org/10.1177/2053168015583346"
   abstract: >
     British political parties select their leaders to win elections. The winning margin of the party leader among the selectorate reflects how likely they think she is to win the General Election. The present research compares the winning margins of party leaders in their party leadership elections and uses the results of this comparison to predict that the party leader with the larger winning margin will become the next Prime Minister. I term this process “the Party Leadership Model”. The model correctly forecasts 8 out of 10 past elections, while making these forecasts 4 years in advance on average. According to a Bayesian analysis, there is a 95 per cent probability that having the larger winning margin in party leadership elections increases the chances of winning the General Election. Because David Cameron performed better among Conservative MPs in 2005 than Ed Miliband did among Labour MPs in 2010, the model predicts Cameron to become Prime Minister again in 2015. The Bayesian calculation puts his chances of re-election at 75 per cent.
+  bibtex: |
+    @article{murr2015party,
+      title={The party leadership model: An early forecast of the 2015 British general election},
+      author={Murr, Andreas Erwin},
+      journal={Research \& Politics},
+      volume={2},
+      number={2},
+      pages={1--9},
+      year={2015},
+      publisher={SAGE Publications Sage UK: London, England}
+    }
   links:
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KN0U9W" }
 
@@ -246,6 +348,17 @@
   doi: "https://doi.org/10.1093/pan/mpu018"
   abstract: >
     We apply a specialized Bayesian method that helps us deal with the methodological challenge of unobserved heterogeneity among immigrant voters. Our approach is based on generalized linear mixed Dirichlet models (GLMDMs) where random effects are specified semiparametrically using a Dirichlet process mixture prior that has been shown to account for unobserved grouping in the data. Such models are drawn from Bayesian nonparametrics to help overcome objections handling latent effects with strongly informed prior distributions. Using 2009 German voting data of immigrants, we show that for difficult problems of missing key covariates and unexplained heterogeneity this approach provides (1) overall improved model fit, (2) smaller standard errors on average, and (3) less bias from omitted variables. As a result, the GLMDM changed our substantive understanding of the factors affecting immigrants' turnout and vote choice. Once we account for unobserved heterogeneity among immigrant voters, whether a voter belongs to the first immigrant generation or not is much less important than the extant literature suggests. When looking at vote choice, we also found that an immigrant's degree of structural integration does not affect the vote in favor of the CDU/CSU, a party that is traditionally associated with restrictive immigration policy.
+  bibtex: |
+    @article{traunmueller2015,
+    title={Modeling Latent Information in Voting Data with Dirichlet Process Priors},
+    volume={23},
+    DOI={10.1093/pan/mpu018},
+    number={1},
+    journal={Political Analysis},
+    author={Traunmüller, Richard and Murr, Andreas and Gill, Jeff},
+    year={2015},
+    pages={1–20}
+    }
   links:
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/27564" }
 
@@ -256,6 +369,21 @@
   doi: "http://dx.doi.org/10.1016/j.electstud.2011.07.005"
   abstract: >
     Many studies report the “wonders of aggregation” and that groups (often) yield better decisions than individuals. Can this “wisdom of crowds”-effect be used to forecast elections? Forecasting models in first-past-the-post systems need to translate vote shares into seat shares by some formula; however, the seat–vote ratio alters from election to election. To circumvent this problem, this paper proposes citizen forecasting, which aggregates citizens’ local expectations to directly forecast constituencies. Using data from the 2010 British Election Study, this paper finds (1) that groups are better forecasters than individuals, (2) that citizen forecasting correctly predicts a hung parliament, and (3) that marginality and group size are important predictors for “getting it right”.
+  bibtex: |
+    @article{murr2011wisdom,
+    title = {“Wisdom of crowds”? A decentralised election forecasting model that uses citizens’ local expectations},
+    journal = {Electoral Studies},
+    volume = {30},
+    number = {4},
+    pages = {771-783},
+    year = {2011},
+    issn = {0261-3794},
+    doi = {https://doi.org/10.1016/j.electstud.2011.07.005},
+    url = {https://www.sciencedirect.com/science/article/pii/S0261379411000977},
+    author = {Andreas Erwin Murr},
+    keywords = {British election, Citizen forecasting, Expectations model, Election forecasting, Wisdom of crowds},
+    abstract = {Many studies report the “wonders of aggregation” and that groups (often) yield better decisions than individuals. Can this “wisdom of crowds”-effect be used to forecast elections? Forecasting models in first-past-the-post systems need to translate vote shares into seat shares by some formula; however, the seat–vote ratio alters from election to election. To circumvent this problem, this paper proposes citizen forecasting, which aggregates citizens’ local expectations to directly forecast constituencies. Using data from the 2010 British Election Study, this paper finds (1) that groups are better forecasters than individuals, (2) that citizen forecasting correctly predicts a hung parliament, and (3) that marginality and group size are important predictors for “getting it right”.}
+    }
   links: []
 
 # ===================================================================
@@ -268,7 +396,28 @@
   year: 2024
   type: book_chapter
   doi: "https://doi.org/10.1007/978-3-658-42694-1_15"
-  links: []
+  abstract: >
+	Wie viele Wahlkreise gewinnt welche Partei bei der Bundestagswahl? Diese Frage war im Vorfeld der Bundestagswahl 2021 trotz des deutschen Mischwahlsystems unter Fachleuten wie auch einer breiteren Öffentlichkeit von besonderem Interesse. Diesem Bedarf an Vorhersagen bedient in jüngerer Zeit eine zunehmende Zahl von Prognosemodellen, die sich jedoch fast ausschliesslich auf die Zweitstimme abzielen. Für Wahlkreise gibt es nicht nur in Deutschland, sondern auch in reinen Mehrheitswahlsystemen, kaum relevante Umfragen. Wir führten daher eine Wahlerwartungsumfrage durch, um den Wahlausgang in jedem einzelnen Bundestagswahlkreis zu prognostizieren. Wir nennen unseren Ansatz Bürger:innenprognose, weil er auf den Erwartungen der Bürger:innen über das Wahlverhalten ihrer Mitbürger:innen beruht und nicht auf deren selbstberichteten Wahlabsichten. In diesem Beitrag stellen wir unsere Bürger:innenprognose vor, evaluieren ihre Genauigkeit und vergleichen sie mit anderen Ansätzen zur Wahlprognose.
+  bibtex: |
+    @Inbook{leininger2024buerger,
+    author="Leininger, Arndt
+    and Murr, Andreas E.
+    and Stoetzer, Lukas F.
+    and Kayser, Mark A.",
+    editor="Schoen, Harald
+    and We{\ss}els, Bernhard",
+    title="B{\"u}rger:innenprognosen in einem Mischwahlsystem: Die deutsche Bundestagswahl 2021 als Testfall",
+    bookTitle="Wahlen und W{\"a}hler: Analysen zur Bundestagswahl 2021",
+    year="2024",
+    publisher="Springer Fachmedien Wiesbaden",
+    address="Wiesbaden",
+    pages="383--411",
+    abstract="Wie viele Wahlkreise gewinnt welche Partei bei der Bundestagswahl? Diese Frage war im Vorfeld der Bundestagswahl 2021 trotz des deutschen Mischwahlsystems unter Fachleuten wie auch einer breiteren {\"O}ffentlichkeit von besonderem Interesse. Diesem Bedarf an Vorhersagen bedient in j{\"u}ngerer Zeit eine zunehmende Zahl von Prognosemodellen, die sich jedoch fast ausschlie{\ss}lich auf die Zweitstimme abzielen. F{\"u}r Wahlkreise gibt es nicht nur in Deutschland, sondern auch in reinen Mehrheitswahlsystemen, kaum relevante Umfragen. Wir f{\"u}hrten daher eine Wahlerwartungsumfrage durch, um den Wahlausgang in jedem einzelnen Bundestagswahlkreis zu prognostizieren. Wir nennen unseren Ansatz B{\"u}rger:innenprognose, weil er auf den Erwartungen der B{\"u}rger:innen {\"u}ber das Wahlverhalten ihrer Mitb{\"u}rger:innen beruht und nicht auf deren selbstberichteten Wahlabsichten. In diesem Beitrag stellen wir unsere B{\"u}rger:innenprognose vor, evaluieren ihre Genauigkeit und vergleichen sie mit anderen Ans{\"a}tzen zur Wahlprognose.",
+    isbn="978-3-658-42694-1",
+    doi="10.1007/978-3-658-42694-1_15",
+    url="https://doi.org/10.1007/978-3-658-42694-1_15"
+    }
+links: []
 
 - title: "\"Wisdom of Crowds\""
   venue: "The Sage Handbook of Electoral Behaviour (Kai Arzheimer, Jocelyn Evans & Michael Lewis-Beck, eds.)"
