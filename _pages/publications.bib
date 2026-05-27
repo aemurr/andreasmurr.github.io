@@ -1,0 +1,12 @@
+---
+permalink: /publications.bib
+layout: null
+sitemap: false
+---
+{%- for pub in site.data.publications -%}
+{%- if pub.bibtex %}
+% {{ pub.title }}
+{{ pub.bibtex | strip }}
+
+{% endif -%}
+{%- endfor -%}
