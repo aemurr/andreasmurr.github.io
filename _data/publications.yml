@@ -43,21 +43,21 @@
   doi: "https://doi.org/10.1016/j.ijforecast.2025.02.006"
   abstract: >
     We draw globally on a major election forecasting tool, political economy models. Vote intention polls in pre-election public surveys are a widely known approach; however, the lesser-known political economy models take a different scientific tack, relying on regression analysis and voting theory, particularly the force of “fundamentals.” We begin our discussion with two advanced industrial democracies, the US and UK. We then examine two less frequently forecasted cases, Mexico and Ghana, to highlight the potential for political-economic forecasting and the challenges faced. In evaluating the performance of political economy models, we argue for their accuracy but do not neglect lead time, parsimony, and transparency. Furthermore, we suggest how the political economic approach can be adapted to the changing landscape that democratic electorates face.
-	bibtex: |
-	@article{leininger2026citizen,
-	title = {Citizen forecasting in a mixed electoral system: The 2021 German federal election as a test case},
-	journal = {International Journal of Forecasting},
-	volume = {42},
-	number = {1},
-	pages = {203-215},
-	year = {2026},
-	issn = {0169-2070},
-	doi = {https://doi.org/10.1016/j.ijforecast.2025.03.007},
-	url = {https://www.sciencedirect.com/science/article/pii/S0169207025000354},
-	author = {Arndt Leininger and Andreas E. Murr and Lukas Stötzer and Mark A. Kayser},
-	keywords = {Forecasting, Elections, Voter expectations, Survey research, Germany},
-	abstract = {Existing studies show that aggregating citizens’ expectations about who will win can predict election outcomes in a majoritarian system. But can so-called citizen forecasting also successfully predict outcomes in mixed-member systems, where constituency results are less important? The existing evidence is mixed and limited in scope. We conducted, therefore, a citizen forecast of the 2021 German federal election by administering an original survey asking citizens who they thought would win in their constituency, what share of the vote each candidate would win in their constituency, and what share of the vote each party would win nationally. Citizens predicted constituency winners and vote shares more accurately than several benchmarks. However, our citizen forecast was based on a non-representative sample from an online-access panel. We conclude that citizen forecasting provides a simple and inexpensive way to predict the various relevant outcomes in mixed-member elections.}
-	}
+  bibtex: |
+    @article{leininger2026citizen,
+    title = {Citizen forecasting in a mixed electoral system: The 2021 German federal election as a test case},
+    journal = {International Journal of Forecasting},
+    volume = {42},
+    number = {1},
+    pages = {203-215},
+    year = {2026},
+    issn = {0169-2070},
+    doi = {https://doi.org/10.1016/j.ijforecast.2025.03.007},
+    url = {https://www.sciencedirect.com/science/article/pii/S0169207025000354},
+    author = {Arndt Leininger and Andreas E. Murr and Lukas Stötzer and Mark A. Kayser},
+    keywords = {Forecasting, Elections, Voter expectations, Survey research, Germany},
+    abstract = {Existing studies show that aggregating citizens’ expectations about who will win can predict election outcomes in a majoritarian system. But can so-called citizen forecasting also successfully predict outcomes in mixed-member systems, where constituency results are less important? The existing evidence is mixed and limited in scope. We conducted, therefore, a citizen forecast of the 2021 German federal election by administering an original survey asking citizens who they thought would win in their constituency, what share of the vote each candidate would win in their constituency, and what share of the vote each party would win nationally. Citizens predicted constituency winners and vote shares more accurately than several benchmarks. However, our citizen forecast was based on a non-representative sample from an online-access panel. We conclude that citizen forecasting provides a simple and inexpensive way to predict the various relevant outcomes in mixed-member elections.}
+    }
   links: []
 
 - title: "Citizen Forecasts of Mexican Presidential Elections, 2020–2024"
