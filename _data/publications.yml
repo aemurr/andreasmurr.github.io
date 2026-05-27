@@ -254,7 +254,7 @@
   doi: "https://www.sciencedirect.com/science/article/pii/S0169207017301371"
   abstract: >
     Most citizens correctly forecast which party will win a given election, and such forecasts usually have a higher level of accuracy than voter intention polls. How do citizens do it? We argue that social networks are a big part of the answer: much of what we know as citizens comes from our interactions with others. Previous research has considered only indirect characteristics of social networks when analyzing why citizens are good forecasters. We use a unique German survey and consider direct measures of social networks in order to explore their role in election forecasting. We find that three network characteristics –  size, political composition, and frequency of political discussion – are among the most important variables when predicting the accuracy of citizens’ election forecasts.
-  bibtex:
+  bibtex: |
     @article{leiter2018social,
     title = {Social networks and citizen election forecasting: The more friends the better},
     journal = {International Journal of Forecasting},
