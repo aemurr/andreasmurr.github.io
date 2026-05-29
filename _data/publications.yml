@@ -439,7 +439,7 @@
   year: 2017
   type: book_chapter
   doi: "https://www.researchgate.net/publication/308985928_Wisdom_of_Crowds"
-bibtex: |
+  bibtex: |
     @incollection{murr2017wisdom,
       author    = {Murr, Andreas E.},
       title     = {Wisdom of Crowds},
