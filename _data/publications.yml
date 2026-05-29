@@ -75,13 +75,28 @@
     }
   links: []
 
-- title: "Citizen Forecasts of Mexican Presidential Elections, 2020–2024"
+- title: "Predicciones ciudadanas de las elecciones presidenciales mexicanas, 2000--2024 [Citizen Forecasts of Mexican Presidential Elections, 2020–2024]"
   venue: "Política y Gobierno"
   year: 2025
   type: journal
   doi: "http://politicaygobierno.cide.edu/index.php/pyg/article/view/1751"
   abstract: >
     La predicción científica de elecciones tiene una tradición larga y creciente en democracias bien establecidas; sin embargo, no ha progresado lo suficiente en América Latina. Para abonar a esto, analizamos las predicciones ciudadanas de las elecciones presidenciales mexicanas de 2000 a 2024. Desarrollamos nuevas herramientas estadísticas para estudiar si las predicciones ciudadanas revelan mejor los resultados electorales que el azar y que las encuestas de intención de voto. A partir de 55 encuestas, encontramos que los ciudadanos se vuelven mejores con el tiempo en predecir resultados electorales. Mientras que los ciudadanos, al inicio de la democracia en México, en el año 2000, predecían peor que el azar, en elecciones presidenciales recientes las han predicho de manera correcta. En la actualidad, dichas predicciones están a la par de las encuestas de intención de voto. A pesar de que los ciudadanos son ahora mejores que el azar al predecir el porcentaje de votos, siguen teniendo peores resultados que las encuestas de intención de voto. Para entender por qué, analizamos el sesgo y la varianza de las predicciones ciudadanas por primera vez en México. Encontramos que las principales razones por las que sus predicciones electorales han empeorado son la socialización bajo un régimen de partido único, la falta de experiencia con elecciones libres y justas, y las preocupaciones infundadas sobre si las elecciones son limpias o no.
+  bibtex: |
+    @article{murr2025predicciones,
+      author    = {Murr, Andreas E.},
+      title     = {Predicciones ciudadanas de las elecciones presidenciales mexicanas, 2000--2024},
+      journal   = {Política y gobierno},
+      volume    = {32},
+      number    = {1},
+      pages     = {1--39},
+      year      = {2025},
+      month     = {2},
+      issn      = {1665-2037},
+      language  = {spanish},
+      url       = {http://politicaygobierno.cide.edu/index.php/pyg/article/view/1751},
+      note      = {English version available at \url{https://www.researchgate.net/publication/393468465_Citizen_forecasts_of_Mexican_presidential_elections_2000-2024}},
+    }
   links:
     - { label: "English version", icon: "fa-solid fa-language", url: "https://www.researchgate.net/publication/393468465_Citizen_forecasts_of_Mexican_presidential_elections_2000-2024" }
     - { label: "Replication", icon: "fa-solid fa-database", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/X5MXHA" }
@@ -424,4 +439,17 @@
   year: 2017
   type: book_chapter
   doi: "https://www.researchgate.net/publication/308985928_Wisdom_of_Crowds"
+bibtex: |
+    @incollection{murr2017wisdom,
+      author    = {Murr, Andreas E.},
+      title     = {Wisdom of Crowds},
+      booktitle = {The {SAGE} Handbook of Electoral Behaviour},
+      editor    = {Arzheimer, Kai and Evans, Jocelyn and Lewis-Beck, Michael S.},
+      publisher = {SAGE},
+      address   = {London},
+      year      = {2017},
+      pages     = {835--860},
+      url       = {https://www.researchgate.net/publication/308985928_Wisdom_of_Crowds},
+    }
   links: []
+    - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://www.researchgate.net/publication/308985928_Wisdom_of_Crowds" }

@@ -1,12 +1,29 @@
 {%- comment -%}
-  Renders a single publication entry. Tight layout:
+  Renders a single publication entry. Layout:
     line 1: title (linked)
     line 2: co-authors (if any)
     line 3: venue, year
-    line 4: action pills (preprint, replication, etc.), abstract toggle,
-             AND bibtex toggle
-  Expects: include.pub — one entry from site.data.publications
+    line 4: action pills (links, abstract toggle, bibtex toggle)
+    [if abstract toggle is open] abstract panel
+    [if bibtex toggle is open]   bibtex panel
+
+  How the toggles work:
+    Two hidden checkboxes (one per toggle) track open/closed state.
+    Clicking a label-styled-as-button checks/unchecks the corresponding
+    box. CSS `:checked ~` sibling selectors then show/hide the matching
+    panel. No JavaScript required.
+
+    The checkboxes need unique IDs because labels' `for=` attributes
+    reference them by ID. We build the IDs from the pub's index in the
+    page (the calling page passes include.index for this).
+
+  Expects:
+    include.pub   — one entry from site.data.publications
+    include.index — a unique number/string for this entry on the page
+                    (used to build unique checkbox IDs)
 {%- endcomment -%}
+
+{%- assign idx = include.index | default: forloop.index | default: include.pub.year -%}
 
 <div class="pub-entry">
   <p class="pub-title">
@@ -49,6 +66,14 @@
   {%- if include.pub.links and include.pub.links.size > 0 -%}{%- assign has_links = true -%}{%- endif -%}
 
   {%- if has_links or has_abstract or has_bibtex %}
+  {%- comment -%}
+    The hidden checkboxes must be SIBLINGS of the panels AND of the
+    action row, with the checkboxes appearing BEFORE both in the DOM,
+    so the CSS sibling selectors (~) can reach them.
+  {%- endcomment -%}
+  {%- if has_abstract %}<input type="checkbox" id="abs-{{ idx }}" class="pub-toggle-input pub-toggle-abstract-input">{%- endif %}
+  {%- if has_bibtex %}<input type="checkbox" id="bib-{{ idx }}" class="pub-toggle-input pub-toggle-bibtex-input">{%- endif %}
+
   <div class="pub-actions">
     {%- if has_links %}
     {% for link in include.pub.links -%}
@@ -56,17 +81,22 @@
     {%- endfor %}
     {%- endif %}
     {%- if has_abstract %}
-    <details class="pub-abstract">
-      <summary><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Abstract</summary>
-      <p class="abstract-body">{{ include.pub.abstract | strip }}</p>
-    </details>
+    <label class="pub-toggle-btn pub-toggle-abstract-btn" for="abs-{{ idx }}"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Abstract</label>
     {%- endif %}
     {%- if has_bibtex %}
-    <details class="pub-bibtex">
-      <summary><i class="fa-solid fa-quote-right" aria-hidden="true"></i>BibTeX</summary>
-      <pre class="bibtex-body"><code>{{ include.pub.bibtex | strip | escape }}</code></pre>
-    </details>
+    <label class="pub-toggle-btn pub-toggle-bibtex-btn" for="bib-{{ idx }}"><i class="fa-solid fa-quote-right" aria-hidden="true"></i>BibTeX</label>
     {%- endif %}
   </div>
+
+  {%- if has_abstract %}
+  <div class="pub-panel pub-panel-abstract">
+    <p class="pub-panel-body">{{ include.pub.abstract | strip }}</p>
+  </div>
+  {%- endif %}
+  {%- if has_bibtex %}
+  <div class="pub-panel pub-panel-bibtex">
+    <pre class="pub-panel-body pub-panel-body-bibtex"><code>{{ include.pub.bibtex | strip | escape }}</code></pre>
+  </div>
+  {%- endif %}
   {%- endif %}
 </div>
