@@ -102,147 +102,6 @@
   margin-top: 0.6em;
 }
 
-/* Shared pill styling for both link pills and the abstract toggle. */
-.pub-link,
-.pub-abstract > summary,
-.pub-bibtex > summary {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4em;
-  font-size: 0.78em;
-  color: $muted-text-color;
-  background: mix($border-color, $background-color, 40%);
-  padding: 0.3em 0.7em;
-  border-radius: $border-radius;
-  text-decoration: none;
-  border: 1px solid transparent;
-  transition: all 0.15s ease;
-  cursor: pointer;
-
-  i {
-    font-size: 0.9em;
-  }
-
-  &:hover {
-    color: $text-color;
-    border-color: $border-color;
-    text-decoration: none;
-  }
-}
-
-.pub-abstract {
-  margin: 0;
-
-  > summary {
-    list-style: none;
-
-    &::-webkit-details-marker {
-      display: none;
-    }
-
-    &::marker {
-      display: none;
-    }
-
-    i {
-      transition: transform 0.15s ease;
-    }
-  }
-
-  &[open] > summary i {
-    transform: rotate(90deg);
-  }
-
-  /* When abstract opens, the body needs to break to a new line
-     below all the action pills. flex-basis: 100% does this. */
-  &[open] {
-    flex-basis: 100%;
-  }
-
-  .abstract-body {
-    margin: 0.6em 0 0;
-    padding: 0.8em 1em;
-    font-size: 0.9em;
-    line-height: 1.65;
-    color: $text-color;
-    background: mix($border-color, $background-color, 25%);
-    border-left: 3px solid $border-color;
-    border-radius: 0;
-  }
-}
-
-/* ===================================================================
-   ADDITIONS for the BibTeX toggle.
-   Paste this into your existing _sass/_publications.scss, at the
-   bottom (anywhere outside another block).
-   =================================================================== */
-
-/* The BibTeX summary pill reuses the same shared pill styling as
-   .pub-link and .pub-abstract > summary. We just need to add it
-   to that shared selector. Find the existing rule:
-
-     .pub-link,
-     .pub-abstract > summary {
-       ...
-     }
-
-   And change it to:
-
-     .pub-link,
-     .pub-abstract > summary,
-     .pub-bibtex > summary {
-       ...
-     }
-
-   That gives the BibTeX pill identical styling to the Abstract pill.
-*/
-
-/* These rules below are the genuinely new ones: */
-
-.pub-bibtex {
-  margin: 0;
-
-  > summary {
-    list-style: none;
-
-    &::-webkit-details-marker {
-      display: none;
-    }
-
-    &::marker {
-      display: none;
-    }
-
-  }
-
-  /* When BibTeX opens, the code block needs to break to its own line
-     below all the action pills, just like the abstract body does. */
-  &[open] {
-    flex-basis: 100%;
-  }
-
-  .bibtex-body {
-    margin: 0.6em 0 0;
-    padding: 0.8em 1em;
-    font-size: 0.8em;
-    line-height: 1.5;
-    color: $text-color;
-    background: mix($border-color, $background-color, 25%);
-    border-left: 3px solid $border-color;
-    border-radius: 0;
-    overflow-x: auto;        /* horizontal scroll if a line is too long */
-    white-space: pre;         /* preserve BibTeX formatting exactly */
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-
-    code {
-      background: none;
-      padding: 0;
-      font-size: inherit;
-      color: inherit;
-    }
-  }
-}
-
 /* ===================================================================
    Style for the "Download all citations as BibTeX" link at the top
    of the publications page. Paste into _sass/_publications.scss.
@@ -268,4 +127,136 @@
       border-bottom-color: $link-color;
     }
   }
+}
+
+/* ===================================================================
+   Toggle pattern: buttons stay anchored, panels open below.
+   ===================================================================
+
+   This REPLACES the existing toggle-related blocks in your
+   _publications.scss.
+
+   FIND these blocks in your existing file and DELETE them:
+
+     .pub-link,
+     .pub-abstract > summary,
+     .pub-bibtex > summary {
+       ...shared pill styling...
+     }
+
+     .pub-abstract {
+       ...abstract toggle styles, the &[open] block, .abstract-body, etc.
+     }
+
+     .pub-bibtex {
+       ...bibtex toggle styles, the &[open] block, .bibtex-body, etc.
+     }
+
+   Then paste in everything below this comment.
+   =================================================================== */
+
+/* Hide the actual checkboxes — they're functional, not visual. */
+.pub-toggle-input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Shared pill styling for link pills and toggle buttons.
+   (Labels styled to look identical to anchor pills.) */
+.pub-link,
+.pub-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 0.78em;
+  color: $muted-text-color;
+  background: mix($border-color, $background-color, 40%);
+  padding: 0.3em 0.7em;
+  border-radius: $border-radius;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: all 0.15s ease;
+  cursor: pointer;
+  user-select: none;
+  font-family: inherit;
+  font-weight: normal;
+
+  i {
+    font-size: 0.9em;
+  }
+
+  &:hover {
+    color: $text-color;
+    border-color: $border-color;
+    text-decoration: none;
+  }
+}
+
+/* Hide all panels by default. */
+.pub-panel {
+  display: none;
+  margin-top: 0.8em;
+}
+
+/* When the abstract checkbox is checked, show the abstract panel
+   and highlight the abstract button. Same for bibtex.
+   Using ~ (general sibling) so it works regardless of how many
+   elements come between the input and the panel. */
+.pub-toggle-abstract-input:checked ~ .pub-panel-abstract {
+  display: block;
+}
+.pub-toggle-bibtex-input:checked ~ .pub-panel-bibtex {
+  display: block;
+}
+
+.pub-toggle-abstract-input:checked ~ .pub-actions .pub-toggle-abstract-btn,
+.pub-toggle-bibtex-input:checked ~ .pub-actions .pub-toggle-bibtex-btn {
+  color: $text-color;
+  border-color: $border-color;
+}
+
+/* Rotate the chevron on the abstract button when the panel is open.
+   The bibtex button uses a quote icon and shouldn't rotate. */
+.pub-toggle-abstract-btn i {
+  transition: transform 0.15s ease;
+}
+.pub-toggle-abstract-input:checked ~ .pub-actions .pub-toggle-abstract-btn i {
+  transform: rotate(90deg);
+}
+
+/* The expanded panel body. */
+.pub-panel-body {
+  margin: 0;
+  padding: 0.8em 1em;
+  font-size: 0.9em;
+  line-height: 1.65;
+  color: $text-color;
+  background: mix($border-color, $background-color, 25%);
+  border-left: 3px solid $border-color;
+  border-radius: 0;
+}
+
+/* BibTeX-specific: monospaced, preserve whitespace, horizontal scroll
+   for long lines. */
+.pub-panel-body-bibtex {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8em;
+  line-height: 1.5;
+  white-space: pre;
+  overflow-x: auto;
+
+  code {
+    background: none;
+    padding: 0;
+    font-size: inherit;
+    color: inherit;
+  }
+}
+
+/* Accessibility: keep keyboard focus on the buttons visible. */
+.pub-toggle-input:focus-visible ~ .pub-actions .pub-toggle-btn,
+.pub-toggle-btn:focus {
+  outline: 2px solid $link-color;
+  outline-offset: 2px;
 }

@@ -13,10 +13,6 @@
     box. CSS `:checked ~` sibling selectors then show/hide the matching
     panel. No JavaScript required.
 
-    The checkboxes need unique IDs because labels' `for=` attributes
-    reference them by ID. We build the IDs from the pub's index in the
-    page (the calling page passes include.index for this).
-
   Expects:
     include.pub   — one entry from site.data.publications
     include.index — a unique number/string for this entry on the page
@@ -66,11 +62,6 @@
   {%- if include.pub.links and include.pub.links.size > 0 -%}{%- assign has_links = true -%}{%- endif -%}
 
   {%- if has_links or has_abstract or has_bibtex %}
-  {%- comment -%}
-    The hidden checkboxes must be SIBLINGS of the panels AND of the
-    action row, with the checkboxes appearing BEFORE both in the DOM,
-    so the CSS sibling selectors (~) can reach them.
-  {%- endcomment -%}
   {%- if has_abstract %}<input type="checkbox" id="abs-{{ idx }}" class="pub-toggle-input pub-toggle-abstract-input">{%- endif %}
   {%- if has_bibtex %}<input type="checkbox" id="bib-{{ idx }}" class="pub-toggle-input pub-toggle-bibtex-input">{%- endif %}
 
