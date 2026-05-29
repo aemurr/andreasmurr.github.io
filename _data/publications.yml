@@ -451,5 +451,5 @@
       pages     = {835--860},
       url       = {https://www.researchgate.net/publication/308985928_Wisdom_of_Crowds},
     }
-  links: []
+  links:
     - { label: "Preprint", icon: "fa-solid fa-file-pdf", url: "https://www.researchgate.net/publication/308985928_Wisdom_of_Crowds" }
