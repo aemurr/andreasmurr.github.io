@@ -15,7 +15,7 @@ Welcome!  I am a political scientist who is interested in elections and statisti
 
 I am Associate Professor (Reader) at the [University of Warwick](https://warwick.ac.uk) and Profesor Investigador Titular at [CIDE](https://www.cide.edu/).  Before that I was Departmental Lecturer at the [University of Oxford](https://www.ox.ac.uk).
 
-I earned my PhD in Government and MA in Public Opinion and Polling from the [University Essex](https://www.essex.ac.uk/), and my Vordiplom in Political Science, Statistics, and Macroeconomics from the [University of Bamberg](https://www.uni-bamberg.de/en/).
+I earned my PhD in Government and MA in Public Opinion and Polling from the [University of Essex](https://www.essex.ac.uk/), and my Vordiplom in Political Science, Statistics, and Macroeconomics from the [University of Bamberg](https://www.uni-bamberg.de/en/).
 
 My academic work has been [published](/publications/) in the *British Journal of Political Science*, *Political Analysis*, *Political Science Research and Methods*, and *Public Opinion Quarterly*, among other outlets.
 
